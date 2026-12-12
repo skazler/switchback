@@ -97,10 +97,10 @@ Push-led — deep DB bench is the anchor (old Week A).
 | | Wrist Work | 2 | 15–20 |  |  |
 | | Ulnar deviation raises | 2 | 15 |  |  |
 | | Half-kneeling windmill | 2 | 5/side |  |  |
-| Push | DB Bench | 3 | 3–5 | 3:00 | deep range, heavy |
-| | Drop-explode pushups | 3 | 5 | 2:00 | fast, full reset each rep |
-| | Push accessory choice | 3 | 8–12 | :90 | choice · optional · flys, dips, OHP, etc. |
-| Pull | Lats choice | 3 | 8–10 | :90 | choice · deep range |
+| Push | Drop-explode pushups | 3 | 5 | 2:00 | fast, full reset each rep |
+| | DB Bench | 3 | 3–5 | 3:00 | deep range, heavy |
+| | Overhead or DB shoulder press | 3 | 8–12 | :90 | choice · optional |
+| Pull | Pull choice | 3 | 8–10 | :90 | choice · deep range |
 | Shoulders | DB lateral raise | 2 | 12–15 | :60 |  |
 | | Rear delt choice | 2 | 12–15 | :60 | choice |
 
