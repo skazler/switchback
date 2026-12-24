@@ -12,14 +12,30 @@ start: 2026-11-16        # ISO date, a Monday — the Monday after RPR (14 NOV)
 
 > Hold the engine, keep the joints honest, and let strength lead.
 
-- **Tue — upper (pull biased)**, **Wed — legs**, **Fri — upper (push biased)**:
+- **Mon — upper (push biased)**, **Thu — legs**, **Fri — upper (pull biased)**:
   the strength days, each opened by prehab.
-- **Mon — bike + athleticism**: fast feet, explosiveness, core.
-- **Thu — bike**, then optional lower conditioning.
-- **Saturday** — R&R.
+- **Tue — bike + athleticism**: fast feet, explosiveness, core.
+- **Wednesday** and **Saturday** — R&R.
 - **Sunday** — a short run; strides if the legs feel good.
 
-## Monday — Bike + athleticism  <!-- M Bike + Athleticism -->
+## Monday — Upper (push biased)  <!-- M Upper (Push Biased) -->
+
+Push-led — deep DB bench is the anchor (old Week A).
+
+| Block | Exercise | Sets | Reps | Rest | Notes |
+|---|---|---|---|---|---|
+| Prehab | Scapula Work | 2 | 10–15 |  |  |
+| | Wrist Work | 2 | 15–20 |  |  |
+| | Ulnar deviation raises | 2 | 15 |  |  |
+| | Half-kneeling windmill | 2 | 5/side |  |  |
+| Push | Drop-explode pushups | 3 | 5 | 2:00 | fast, full reset each rep |
+| | DB Bench | 3 | 3–5 | 3:00 | deep range, heavy |
+| | Overhead or DB shoulder press | 3 | 8–12 | :90 | choice · optional |
+| Pull | Pull choice | 3 | 8–10 | :90 | choice · deep range |
+| Shoulders | DB lateral raise | 2 | 12–15 | :60 |  |
+| | Rear delt choice | 2 | 12–15 | :60 | choice |
+
+## Tuesday — Bike + athleticism  <!-- T Bike + Athleticism -->
 
 Bike, then athleticism — fast feet, explosiveness, core. Quality over
 volume: low contacts, land quick, stop before anything gets grindy.
@@ -39,24 +55,15 @@ volume: low contacts, land quick, stop before anything gets grindy.
 | Core | Pallof hold + march | 2 | 10–15s/side | :45 |  |
 | | GHD situps | 3 | 10–15 | :60 |  |
 
-## Tuesday — Upper (pull biased)  <!-- T Upper (Pull Biased) -->
+## Wednesday — R&R  <!-- W R&R -->
 
-Pull-led — weighted pullups are the anchor (old Week B).
+Rest and recover. Walk, mobility, sauna — or nothing at all.
 
 | Block | Exercise | Sets | Reps | Rest | Notes |
 |---|---|---|---|---|---|
-| Prehab | Wrist Work | 2 | 15–20 |  |  |
-| | Ulnar deviation raises | 2 | 15 |  |  |
-| | Scapula Work | 2 | 10–15 |  |  |
-| | Half-kneeling windmill | 2 | 5/side |  |  |
-| Pull | Pullups | 3 | 3–5 | 3:00 | weighted, heavy |
-| | SA lats | 3 | 8–10 | :90 | deep range |
-| | Face pulls | 2 | 15 | :60 | deep range |
-| Push | Kettlebell pushups | 3 | 8–12 | :90 | deep range |
-| Shoulders | DB lateral raise | 2 | 12–15 | :60 |  |
-| | Rear delt choice | 2 | 12–15 | :60 | choice |
+|  | Rest & recovery |  |  |  | walk, mobility |
 
-## Wednesday — Legs  <!-- W Legs -->
+## Thursday — Legs  <!-- Th Legs -->
 
 One session: power, then the hinge, a heavy lift, and quads, with
 prehab at both ends.
@@ -73,34 +80,20 @@ prehab at both ends.
 | Prehab | Zercher jefferson curls | 2 | 10–15 | :60 |  |
 | Core | Bosu pikes + tucks | 2 | AMRAP |  |  |
 
-## Thursday — Bike + lower conditioning  <!-- Th Bike + Lower Conditioning -->
+## Friday — Upper (pull biased)  <!-- F Upper (Pull Biased) -->
 
-Monday's shape, rotated onto the legs — hinge, squat, jump, then one
-core/upper piece to close the round. Continuous, same as Monday.
-
-| Block | Exercise | Sets | Reps | Rest | Notes |
-|---|---|---|---|---|---|
-| Ride | Bike | 1 | 30 min |  | easy–moderate, Z2 |
-| Conditioning (optional) | Kettlebell Swings | 5 | 20 |  | optional · russian |
-| | Goblet Squats | 5 | 10 |  | optional |
-| | Squat Jumps | 5 | 10 |  | optional · land quiet |
-| | Renegade Row | 5 | 10 |  | optional · 5/side; hips square |
-| Accessory (optional) | Upper accessory lift choice | 2–3 | 8–12 |  | choice · optional · anything upper or full-body |
-
-## Friday — Upper (push biased)  <!-- F Upper (Push Biased) -->
-
-Push-led — deep DB bench is the anchor (old Week A).
+Pull-led — weighted pullups are the anchor (old Week B).
 
 | Block | Exercise | Sets | Reps | Rest | Notes |
 |---|---|---|---|---|---|
-| Prehab | Scapula Work | 2 | 10–15 |  |  |
-| | Wrist Work | 2 | 15–20 |  |  |
+| Prehab | Wrist Work | 2 | 15–20 |  |  |
 | | Ulnar deviation raises | 2 | 15 |  |  |
+| | Scapula Work | 2 | 10–15 |  |  |
 | | Half-kneeling windmill | 2 | 5/side |  |  |
-| Push | Drop-explode pushups | 3 | 5 | 2:00 | fast, full reset each rep |
-| | DB Bench | 3 | 3–5 | 3:00 | deep range, heavy |
-| | Overhead or DB shoulder press | 3 | 8–12 | :90 | choice · optional |
-| Pull | Pull choice | 3 | 8–10 | :90 | choice · deep range |
+| Pull | Pullups | 3 | 3–5 | 3:00 | weighted, heavy |
+| | SA lats | 3 | 8–10 | :90 | deep range |
+| | Face pulls | 2 | 15 | :60 | deep range |
+| Push | Kettlebell pushups | 3 | 8–12 | :90 | deep range |
 | Shoulders | DB lateral raise | 2 | 12–15 | :60 |  |
 | | Rear delt choice | 2 | 12–15 | :60 | choice |
 
