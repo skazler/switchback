@@ -16,7 +16,7 @@ start: 2026-11-16        # ISO date, a Monday — the Monday after RPR (14 NOV)
   the strength days, each opened by prehab.
 - **Tue — bike + athleticism**: fast feet, explosiveness, core.
 - **Wednesday** and **Saturday** — R&R.
-- **Sunday** — a short run; strides if the legs feel good.
+- **Sunday** — short cardio, any kind (e.g. an easy run); strides if the legs feel good.
 
 ## Monday — Upper (push biased)  <!-- M Upper (Push Biased) -->
 
@@ -105,11 +105,12 @@ Rest and recover. Walk, mobility, sauna — or nothing at all.
 |---|---|---|---|---|---|
 |  | Rest & recovery |  |  |  | walk, mobility |
 
-## Sunday — Short run  <!-- Su Short Run -->
+## Sunday — Cardio  <!-- Su Cardio -->
 
-A short run; strides if the legs feel good.
+Short, easy cardio of any kind — a run, for example; strides if the
+legs feel good.
 
 | Block | Exercise | Sets | Reps | Rest | Notes |
 |---|---|---|---|---|---|
-| Run | Easy run | 1 | 20–30 min |  | conversational, Z2 |
+| Cardio | Cardio choice | 1 | 20–30 min |  | choice · any kind, e.g. an easy run · conversational, Z2 |
 | | Strides | 4–6 | 20s | :60 | optional · relaxed fast, full recovery |

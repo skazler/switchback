@@ -278,7 +278,7 @@
 			// Inherit the shown week, or a row added to Week A vanishes the
 			// moment the toggle is on Week B.
 			week: weeks.length ? selectedWeek : undefined,
-			format: inferFormat(choice.name, session.day ?? ''),
+			format: inferFormat(choice.name, group, session.day ?? ''),
 			extra: true
 		};
 		const snap = $state.snapshot(session);
@@ -351,7 +351,7 @@
 			exercise_id: choice.entry?.id ?? '',
 			name: choice.name,
 			choiceFor: target.choiceFor ?? target.name,
-			format: inferFormat(choice.name, session.day ?? '')
+			format: inferFormat(choice.name, target.group ?? '', session.day ?? '')
 		};
 		const updated = {
 			...snap,

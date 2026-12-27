@@ -12,11 +12,24 @@ export function today(): string {
 const WEEK_ROW = /^week\s+(\w+)$/i;
 const SESSION_ROW = /^session\s*\d+/i;
 
-/** Infer how a movement is logged from its name + the day label. */
-export function inferFormat(name: string, dayLabel = ''): LogFormat {
-	const s = `${name} ${dayLabel}`.toLowerCase();
-	if (/climb|hangboard|boulder|\bv\d/.test(s)) return 'climb';
-	if (/ride|bike|cycl|\bz2\b|zone 2|endurance|tempo|vo2|threshold|\brun\b|jog|hike/.test(s)) return 'ride';
+const CLIMB = /climb|hangboard|boulder|\bv\d/;
+const CARDIO = /cardio/;
+const RIDE = /ride|bike|cycl|\bz2\b|zone 2|endurance|tempo|vo2|threshold|\brun\b|jog|hike/;
+
+/** Infer how a movement is logged. The row's own name and block decide; the
+ *  day label is only a fallback for rows with no block, so a mixed day like
+ *  "Bike + Athleticism" doesn't turn its jumps and core work into rides.
+ *  "Cardio" (any kind, logged by duration) defaults to time. */
+export function inferFormat(name: string, group = '', dayLabel = ''): LogFormat {
+	const own = `${name} ${group}`.toLowerCase();
+	if (CLIMB.test(own)) return 'climb';
+	if (CARDIO.test(own)) return 'time';
+	if (RIDE.test(own)) return 'ride';
+	if (!group) {
+		const day = dayLabel.toLowerCase();
+		if (CLIMB.test(day)) return 'climb';
+		if (RIDE.test(day) && !/\+/.test(day)) return 'ride';
+	}
 	return 'strength';
 }
 
@@ -24,6 +37,7 @@ export function inferFormat(name: string, dayLabel = ''): LogFormat {
  *  against. Week A/B dividers tag the exercises that follow (dropped as rows). */
 export function buildPlanned(dayLabel: string, rows: SessionRow[]): PlannedExercise[] {
 	let week: string | undefined;
+	let block = ''; // a blank Block cell continues the block above it
 	const planned: PlannedExercise[] = [];
 	for (const r of rows) {
 		if (!r.name) continue;
@@ -33,6 +47,7 @@ export function buildPlanned(dayLabel: string, rows: SessionRow[]): PlannedExerc
 			continue;
 		}
 		if (SESSION_ROW.test(r.name)) continue;
+		if (r.group) block = r.group;
 		planned.push({
 			exercise_id: r.ref?.id ?? '',
 			name: r.name,
@@ -42,7 +57,7 @@ export function buildPlanned(dayLabel: string, rows: SessionRow[]): PlannedExerc
 			rest: r.rest || undefined,
 			notes: r.notes || undefined,
 			week,
-			format: inferFormat(r.name, dayLabel)
+			format: inferFormat(r.name, block, dayLabel)
 		});
 	}
 	return planned;
